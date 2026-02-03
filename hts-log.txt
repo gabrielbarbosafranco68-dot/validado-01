@@ -1,0 +1,20 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 28 Jan 2026 21:10:33 at https://deliverynopontodogosto.pages.dev +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://deliverynopontodogosto.pages.dev -O1 "C:\Meus Sites\clone restaurante 01" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:10:34	Warning: 	File not parsed, looks like binary: https://deliverynopontodogosto.pages.dev/robots.txt
+22:16:31	Error: 	Exit requested by shell or user
+22:16:40	Error: 	Exit requested by shell or user
+22:16:40	Error: 	"" (-1) at link https://deliverynopontodogosto.pages.dev/signals/config/css/js/images/marmita6.jpg (from https://deliverynopontodogosto.pages.dev/signals/config/css/js/jquery.min.js)
+22:16:40	Error: 	Exit requested by shell or user
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 hours 6 minutes 7 seconds : 11349 links scanned, 11347 files written (2214839183 bytes overall) [506941208 bytes received at 127789 bytes/sec], 2192784012 bytes transferred using HTTP compression in 11242 files, ratio 21%, 123.8 requests per connection
+(4 errors, 1 warnings, 0 messages)
+* * MIRROR ABORTED! * *
+The current temporary cache is required for any update operation and only contains data downloaded during the present aborted session.
+The former cache might contain more complete information; if you do not want to lose that information, you have to restore it and delete the current cache.
+This can easily be done here by erasing the hts-cache/new.* files]
